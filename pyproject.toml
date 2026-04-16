@@ -1,0 +1,5 @@
+[project]
+name = "diary"
+version = "0.1.0"
+description = "Diary API with FastAPI + Postgres"
+requires-python = ">=3.11"
